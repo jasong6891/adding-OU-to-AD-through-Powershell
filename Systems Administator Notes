@@ -1,0 +1,5 @@
+Added Organizational Unit-Sales to AD DS using Powershell.
+
+Code: New-ADOrganizationalUnit -Name "Sales" -Path "DC=green,DC=com"
+
+Successful!!
